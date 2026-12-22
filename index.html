@@ -22,7 +22,7 @@ body{margin:0;background:#081a27;color:var(--snow);font:16px/1.45 Karla,system-u
 .sc.on{opacity:1}
 .sc:not(.on) *{animation-play-state:paused}
 .sc svg{position:absolute;inset:0;width:100%;height:100%;display:block;transform-origin:50% 40%}
-.sc.on svg{animation:kb 7s ease-out forwards}
+.sc.on svg{animation:kb 5.25s ease-out forwards}
 @keyframes kb{from{transform:scale(1.09)}to{transform:scale(1)}}
 .cap{position:absolute;left:0;right:0;bottom:0;padding:22cqw 7cqw 9cqw;background:linear-gradient(transparent,rgba(8,26,39,.85) 45%);opacity:0;transform:translateY(12px);transition:opacity .9s .5s,transform .9s .5s}
 .sc.on .cap{opacity:1;transform:none}
@@ -55,13 +55,13 @@ button:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
 
 <!-- 0 unboxing -->
 <style>
-.box{transform-origin:200px 520px;animation:shake 6s ease-in-out forwards}
+.box{transform-origin:200px 520px;animation:shake 4.5s ease-in-out forwards}
 @keyframes shake{0%,8%{transform:none}12%{transform:rotate(-4deg)}16%{transform:rotate(4deg)}20%{transform:rotate(-3deg)}24%{transform:none}30%{transform:rotate(-5deg)}34%{transform:rotate(5deg)}38%,100%{transform:none}}
-.lid{transform-origin:200px 380px;animation:lid 6s cubic-bezier(.3,.6,.4,1) forwards}
+.lid{transform-origin:200px 380px;animation:lid 4.5s cubic-bezier(.3,.6,.4,1) forwards}
 @keyframes lid{0%,40%{transform:none}55%{transform:translate(60px,-260px) rotate(30deg)}70%,100%{transform:translate(150px,-520px) rotate(70deg);opacity:0}}
-.burst{transform-origin:200px 390px;opacity:0;animation:burst 6s ease-out forwards}
+.burst{transform-origin:200px 390px;opacity:0;animation:burst 4.5s ease-out forwards}
 @keyframes burst{0%,42%{opacity:0;transform:scale(.2) rotate(0)}55%{opacity:1}100%{opacity:.85;transform:scale(1.15) rotate(40deg)}}
-.pop{opacity:0;transform-origin:200px 390px;animation:pop 6s ease-out forwards}
+.pop{opacity:0;transform-origin:200px 390px;animation:pop 4.5s ease-out forwards}
 @keyframes pop{0%,44%{opacity:0;transform:scale(.3)}60%{opacity:1;transform:scale(1.1)}70%,100%{opacity:1;transform:scale(1)}}
 .tag{transform-origin:110px 430px;animation:tag 2.4s ease-in-out infinite alternate}@keyframes tag{to{transform:rotate(6deg)}}
 </style>
@@ -113,8 +113,8 @@ button:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
 
 <!-- 1 drawbridge -->
 <style>
-.car{animation:car 6s linear forwards}@keyframes car{from{transform:translateX(-140px)}to{transform:translateX(430px)}}
-.gull{animation:gull 6s linear forwards}@keyframes gull{from{transform:translate(420px,0)}to{transform:translate(-80px,-40px)}}
+.car{animation:car 4.5s linear forwards}@keyframes car{from{transform:translateX(-140px)}to{transform:translateX(430px)}}
+.gull{animation:gull 4.5s linear forwards}@keyframes gull{from{transform:translate(420px,0)}to{transform:translate(-80px,-40px)}}
 .wing{transform-box:fill-box;transform-origin:center bottom;animation:flap .5s ease-in-out infinite alternate}@keyframes flap{to{transform:scaleY(-.6)}}
 </style>
 <section class="sc" data-i="1">
@@ -138,7 +138,7 @@ button:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
 
 <!-- 2 the inn -->
 <style>
-.walk{animation:walk 6s ease-out forwards}@keyframes walk{from{transform:translateX(-90px)}to{transform:translateX(40px)}}
+.walk{animation:walk 4.5s ease-out forwards}@keyframes walk{from{transform:translateX(-90px)}to{transform:translateX(40px)}}
 .lt{animation:tw 1.6s ease-in-out infinite alternate}.lt:nth-child(2n){animation-delay:-.8s}@keyframes tw{to{opacity:.35}}
 </style>
 <section class="sc" data-i="2">
@@ -165,7 +165,7 @@ button:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
 
 <!-- 3 bikes -->
 <style>
-.ride{animation:ride 6s linear forwards}@keyframes ride{from{transform:translateX(-60px)}to{transform:translateX(250px)}}
+.ride{animation:ride 4.5s linear forwards}@keyframes ride{from{transform:translateX(-60px)}to{transform:translateX(250px)}}
 .wh{transform-box:fill-box;transform-origin:center;animation:spin .6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 </style>
 <section class="sc" data-i="3">
@@ -192,10 +192,10 @@ button:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
 
 <!-- 4 oysters -->
 <style>
-.clinkL{transform-origin:150px 360px;animation:cl 6s ease-in-out forwards}.clinkR{transform-origin:250px 360px;animation:cr 6s ease-in-out forwards}
+.clinkL{transform-origin:150px 360px;animation:cl 4.5s ease-in-out forwards}.clinkR{transform-origin:250px 360px;animation:cr 4.5s ease-in-out forwards}
 @keyframes cl{0%,30%{transform:none}50%,62%{transform:translateX(26px) rotate(8deg)}80%,100%{transform:none}}
 @keyframes cr{0%,30%{transform:none}50%,62%{transform:translateX(-26px) rotate(-8deg)}80%,100%{transform:none}}
-.spark{opacity:0;animation:sp 6s forwards}@keyframes sp{0%,48%{opacity:0;transform:scale(.4)}55%{opacity:1;transform:scale(1)}70%,100%{opacity:0}}
+.spark{opacity:0;animation:sp 4.5s forwards}@keyframes sp{0%,48%{opacity:0;transform:scale(.4)}55%{opacity:1;transform:scale(1)}70%,100%{opacity:0}}
 </style>
 <section class="sc" data-i="4">
 <svg viewBox="0 0 400 760" preserveAspectRatio="xMidYMid slice">
@@ -217,8 +217,8 @@ button:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
 <style>
 .steam{animation:st 3s ease-out infinite}.steam:nth-of-type(2){animation-delay:-1s}.steam:nth-of-type(3){animation-delay:-2s}
 @keyframes st{from{transform:translateY(0) scale(.6);opacity:.8}to{transform:translateY(-90px) scale(1.6);opacity:0}}
-.jump{animation:jp 6s ease-in forwards}@keyframes jp{0%,45%{transform:none}60%{transform:translate(30px,-40px)}75%,100%{transform:translate(58px,60px);opacity:0}}
-.splash{opacity:0;animation:spl 6s forwards}@keyframes spl{0%,72%{opacity:0}78%{opacity:1}100%{opacity:0}}
+.jump{animation:jp 4.5s ease-in forwards}@keyframes jp{0%,45%{transform:none}60%{transform:translate(30px,-40px)}75%,100%{transform:translate(58px,60px);opacity:0}}
+.splash{opacity:0;animation:spl 4.5s forwards}@keyframes spl{0%,72%{opacity:0}78%{opacity:1}100%{opacity:0}}
 </style>
 <section class="sc" data-i="5">
 <svg viewBox="0 0 400 760" preserveAspectRatio="xMidYMid slice">
@@ -244,7 +244,7 @@ button:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
 .fl{transform-box:fill-box;transform-origin:center bottom;animation:fl .35s ease-in-out infinite alternate}.fl2{animation-duration:.27s;animation-delay:-.1s}.fl3{animation-duration:.42s}
 @keyframes fl{to{transform:scale(.86,1.12) skewX(4deg)}}
 .glow{animation:gl .5s ease-in-out infinite alternate}@keyframes gl{to{opacity:.6}}
-.mm{animation:mm 6s ease-in-out forwards}@keyframes mm{0%{transform:none}50%,100%{transform:translate(-6px,8px)}}
+.mm{animation:mm 4.5s ease-in-out forwards}@keyframes mm{0%{transform:none}50%,100%{transform:translate(-6px,8px)}}
 </style>
 <section class="sc" data-i="6">
 <svg viewBox="0 0 400 760" preserveAspectRatio="xMidYMid slice">
@@ -269,8 +269,8 @@ button:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
 
 <!-- 7 sunset skipjack -->
 <style>
-.sail{animation:sail 6s linear forwards}@keyframes sail{from{transform:translateX(-120px)}to{transform:translateX(90px)}}
-.sun{animation:sun 6s ease-in forwards}@keyframes sun{to{transform:translateY(30px)}}
+.sail{animation:sail 4.5s linear forwards}@keyframes sail{from{transform:translateX(-120px)}to{transform:translateX(90px)}}
+.sun{animation:sun 4.5s ease-in forwards}@keyframes sun{to{transform:translateY(30px)}}
 </style>
 <section class="sc" data-i="7">
 <svg viewBox="0 0 400 760" preserveAspectRatio="xMidYMid slice">
@@ -319,7 +319,7 @@ button:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
 <script>
 {
 const $=id=>document.getElementById(id);
-const S=[...document.querySelectorAll('.sc')],N=S.length,D=6,END=(N-1)*D+3;
+const S=[...document.querySelectorAll('.sc')],N=S.length,D=4.5,END=(N-1)*D+3;
 $('bar').innerHTML=S.slice(0,N-1).map(()=>'<i></i>').join('');
 const bars=[...$('bar').children];
 S[0].classList.add('on');
@@ -356,7 +356,7 @@ async function render(){
  [72,76,79,84,88].forEach((m,j)=>bell(hz(m+12),t+j*.14,.08));pad([48,64,67,72],t,2.5);
  /* crackle at the fire */
  for(let k=0;k<70;k++){const tt=7*D+Math.random()*D;const s=ac.createBufferSource();s.buffer=noise;const h=ac.createBiquadFilter();h.type='bandpass';h.frequency.value=1500+Math.random()*3000;const e=ac.createGain();e.gain.setValueAtTime(.12*Math.random(),tt);e.gain.exponentialRampToValueAtTime(.0001,tt+.03);s.connect(h);h.connect(e);out(e,.1);s.start(tt,Math.random()*3,.05)}
- [84,88,91,96,100].forEach((m,j)=>bell(hz(m),2.55+j*.07,.09));
+ [84,88,91,96,100].forEach((m,j)=>bell(hz(m),1.9+j*.07,.09));
  return ac.startRendering();
 }
 render().then(b=>{au.src=URL.createObjectURL(wav(b));au.load();ready=true}).catch(e=>console.error('audio',e));
